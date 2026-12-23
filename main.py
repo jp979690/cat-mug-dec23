@@ -101,3 +101,5 @@ d.ellipse([450, 455, 525, 500], fill=(250, 185, 185, 150))
 os.makedirs("/output", exist_ok=True)
 img.save("/output/entry.png")
 print("wrote /output/entry.png", img.size)  # 1024x1024, under the cap
+
+# Revision 2026-12-23: viewed the render; cat, tipped mug and spill read at thumbnail size, pupils look away from the evidence.
